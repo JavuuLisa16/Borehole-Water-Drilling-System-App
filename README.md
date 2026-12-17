@@ -119,3 +119,40 @@ Database Setup
 3. Create or restore the "BoreholeDrillingDB" database.
 4. Execute the supplied SQL database script to create the required tables and relationships.
 5. Update the database connection string in the application to match your SQL Server instance.
+Running the Application
+
+1. Clone or download this repository.
+2. Open the ".sln" solution file in Visual Studio.
+3. Restore any required NuGet packages, if applicable.
+4. Confirm that the SQL Server database connection string is configured correctly.
+5. Build and run the application.
+
+Repository Structure
+
+Borehole-Water-Drilling-System-App/
+│
+├── WindowsFormsApp1.sln
+│
+├── WindowsFormsApp1/
+│   ├── Forms/
+│   ├── Models/
+│   ├── Services/
+│   └── Other project files
+│
+├── Database/
+│   └── BoreholeDrillingDB_Schema.sql
+│
+└── README.md
+
+
+Project Purpose
+
+This project demonstrates the development of a database-driven desktop application, integrating C# Windows Forms with Microsoft SQL Server to support the management of borehole drilling services.
+
+It demonstrates database design, CRUD operations, relational database management, user interface development and application-database integration.
+
+Author
+Mr L Javu
+
+
+Developed as an academic project for Information and Communication Technology (ICT).
